@@ -48,7 +48,7 @@
     "@lezer/generator": "1.8.1",
     "@lezer/highlight": "1.2.5",
     "@lezer/lr": "1.4.7",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
